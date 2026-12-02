@@ -30,7 +30,7 @@ export const Counter = () => {
 export default function App() {
   return (
     <View style={styles.container}>
-    <Text style={styles.titulo}>¡Hola mundo!</Text>
+    <Text style={styles.titulo}>¡Vamos a hacer una planta!</Text>
       <Counter />
     </View>
   );
